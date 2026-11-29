@@ -1,4 +1,4 @@
-﻿# Backlog Technique MoSCoW — Projet Fédérateur AI-BD_BI
+# Backlog Technique MoSCoW — Projet Fédérateur AI-BD_BI
 ## TuniCase AI — Advanced RAG for Tunisian Commercial Case Law
 ### Découpage Agile des User Stories & Critères d'Acceptation
 
