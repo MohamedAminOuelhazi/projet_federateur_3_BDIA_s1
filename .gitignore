@@ -7,6 +7,7 @@ venv/
 # Environment variables
 .env
 .env.*
+!.env.example
 
 # Jupyter
 .ipynb_checkpoints/
@@ -37,3 +38,38 @@ reports/comparisons/
 # Temporary files
 temp/
 tmp/
+# Extracted legal documents and local datasets
+extraction/*.jsonl
+
+# Ignore other extracted datasets, but keep the shared V2 input
+extracted_*.jsonl
+!extracted_v2.jsonl
+
+*.pdf
+data/raw/
+data/interim/
+data/processed/
+
+# Generated chunking artifacts
+chunking/structure_aware/reports/
+chunking/structure_aware/archive/
+
+# Generated evaluation outputs
+chunking/structure_aware/evaluation/reports/
+chunking/structure_aware/evaluation/datasets/retrieval_semantic_review_v1.csv
+
+# Model files and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.model
+
+# Local experiment and installation plans
+experiments/
+install_plan.json
+rag_cuda_plan.json
+torch_cpu_plan.json
+torch_cuda_plan.json
+requirements_before_rag.txt
