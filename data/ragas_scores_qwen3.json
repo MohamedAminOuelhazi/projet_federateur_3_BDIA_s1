@@ -1,0 +1,27 @@
+{
+  "per_question": [
+    {
+      "id": "Q01",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.3632644359927346,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q02",
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.3970665592348572,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q06",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.38301363147474743,
+      "context_recall": 1.0
+    }
+  ],
+  "mean": {
+    "faithfulness": 0.6666666666666666,
+    "answer_relevancy": 0.38111487556744644,
+    "context_recall": 1.0
+  }
+}

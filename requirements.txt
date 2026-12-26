@@ -1,0 +1,12 @@
+# Session 2: Arabic PDF extraction, embeddings, and Qdrant ingestion/search
+pymupdf>=1.24,<2
+qdrant-client>=1.16,<1.17
+sentence-transformers>=3,<6
+rank-bm25>=0.2.2,<0.3
+openai>=1.70,<3
+fastapi>=0.110,<1
+uvicorn[standard]>=0.28,<1
+sse-starlette>=2,<3
+sqlalchemy>=2,<3
+asyncpg>=0.29,<1
+python-dotenv>=1,<2
