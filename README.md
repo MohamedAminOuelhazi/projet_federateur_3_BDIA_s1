@@ -10,11 +10,9 @@ Le projet vise à évoluer vers la jurisprudence commerciale tunisienne lorsque 
 
 | Membre | Responsabilité initiale |
 | --- | --- |
-| Mohamed Amine Ouelhazi | Cadrage produit, corpus et validation métier |
-| Samer Soltani | Ingestion, retrieval et backend |
-| Sirine Rahal | Interface, expérience utilisateur et qualité |
-
-Cette répartition est une proposition de départ à ajuster selon les compétences et la charge de l’équipe.
+| Mohamed Amine Ouelhazi | Ingestion, embeddings, retrieval et Qdrant  |
+| Samer Soltani | FastAPI, API, Docker et CI/CD |
+| Sirine Rahal |  Préparation du corpus, benchmark, évaluation, interface, et qualité |
 
 ## Corpus initial
 
@@ -156,25 +154,13 @@ python scripts/evaluate_retrieval.py --no-reranker
 The hybrid demo accepts `--fused-limit 10` to compare a smaller reranker candidate pool with the required Top‑20 configuration. The Cross-Encoder defaults to 384 input tokens and batches of 8; set `BGE_DEVICE=cuda` in PowerShell for a GPU run when CUDA is available.
 
 
+## INTERFACE TuncaseAI
+
 ![alt text](image.png)
 ![alt text](image-1.png)
 ![alt text](image-2.png)
 ![alt text](image-3.png)
 
-## État Session 1
 
-- [x] Source initiale identifiée
-- [x] Cadrage du cas d’usage et du périmètre initial
-- [x] Backlog MoSCoW initial
-- [ ] Dépôt Git distant créé/confirmé par l’équipe
-- [ ] Choix vectoriel et architecture validés par l’équipe
-- [ ] Jeu de questions de référence préparé pour la Session 2/3
-- [x] Script d’ingestion PDF et recherche Top-k ajoutés
-- [x] Qdrant/PostgreSQL localement actifs; conflit de nom évite de recréer le Qdrant existant
-- [x] BGE-M3 loaded and initial collection indexed
-- [ ] Benchmark de deux configurations de chunking sur 10 questions réalisé
-- [x] Dense + BM25 + RRF + Cross-Encoder pipeline implemented
-- [ ] Reindex with issuing-law/code section metadata
-- [ ] Human validation and retrieval metrics on golden questions
-- [ ] Ragas metrics after configuring a generator and evaluator
+
 
